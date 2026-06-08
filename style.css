@@ -1,0 +1,22 @@
+.modal-active {
+    display: flex !important;
+}
+
+.contact-highlight {
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.toast-item {
+    animation: slideIn 0.2s ease-out forwards;
+}
