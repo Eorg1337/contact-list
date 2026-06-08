@@ -335,7 +335,7 @@ function drawSearch() {
                 <div class="text-xs text-gray-500 truncate">${c.position} &bull; ${c.phone}</div>
             </div>
             <button class="se_del p-1 text-gray-400 hover:text-red-600 text-sm">
-                ❌
+                X
             </button>
         `;
         
